@@ -1,0 +1,40 @@
+** start of script.js **
+
+// Greeting to the user
+console.log("Hello! I'm your coding fun fact guide!");
+
+// Variables for the bot
+let botName = "CodeBuddy";
+let botLocation = "the digital realm";
+let favoriteLanguage = "JavaScript";
+
+// Greeting using the variables
+console.log(`My name is ${botName} and I live on ${botLocation}.`);
+
+// Favorite language info
+console.log(`My favorite programming language is ${favoriteLanguage}.`);
+
+// First fun fact using the favoriteLanguage variable
+let codingFact = `JavaScript is versatile and runs in the browser and on servers thanks to ${favoriteLanguage}.`;
+
+// Log the first fact
+console.log(codingFact);
+
+// Reassign to a new fact
+codingFact = `${favoriteLanguage} was created in 10 days and has grown into a language used by millions of developers.`;
+console.log(codingFact);
+
+// Reassign again with another fact
+codingFact = `Modern ${favoriteLanguage} features, like async/await, help manage asynchronous code more cleanly.`;
+console.log(codingFact);
+
+// Farewell message
+console.log(`It was fun sharing these facts with you. Goodbye! - ${botName} from ${botLocation}.`);
+
+
+
+
+
+
+** end of script.js **
+
